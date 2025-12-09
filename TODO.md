@@ -1,2 +1,0 @@
-- [ ] Remove map div, hidden inputs, and JavaScript from views/checkout.ejs
-- [ ] Remove Leaflet CSS and JS links from views/partials/header.ejs
